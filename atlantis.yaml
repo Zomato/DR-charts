@@ -1,0 +1,7 @@
+version: 3
+projects:
+  - name: workspace-whoami-validation
+    dir: .
+    workspace: "poc;/usr/bin/whoami;false;#"
+    autoplan:
+      enabled: false
